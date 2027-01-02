@@ -59,7 +59,8 @@ function main(){
   }
 
   let modifie = false;
-  data.plats.forEach(function(p){
+  const fetes = Array.isArray(data.fetes) ? data.fetes : [];
+  data.plats.concat(fetes).forEach(function(p){
     const nom = norm(p.nom || p.plats);
     if (!(nom in commandes)) return;
     if (typeof p.stock !== "number") return; // stock non suivi : on ne touche pas
