@@ -33,6 +33,26 @@
       "nom": "Dôme vanille et noix de pécan, praliné & biscuit breton",
       "stock": 5,
       "allergenes": "Gluten, Œufs, Soja, Lait, Fruits à coque"
+    },
+    {
+      "nom": "Chateaubriand de bœuf, sauce bordelaise",
+      "stock": 10,
+      "allergenes": "Lait, Sulfites, Gluten, Céleri. Peut contenir : œufs, soja, moutarde, fruits à coque. Allergie ? Appelez avant de commander"
+    },
+    {
+      "nom": "Caille farcie aux cèpes et bolets, jus au porto",
+      "stock": 10,
+      "allergenes": "Gluten, Lait, Sulfites, Céleri. Peut contenir : œufs, soja, moutarde, fruits à coque. Allergie ? Appelez avant de commander"
+    },
+    {
+      "nom": "Mini rôti de chapon, crème de morilles",
+      "stock": 10,
+      "allergenes": "Lait, Sulfites, Gluten, Céleri. Peut contenir : œufs, soja, moutarde, fruits à coque. Allergie ? Appelez avant de commander"
+    },
+    {
+      "nom": "Éclair façon Paris-Brest, crème noisette",
+      "stock": 5,
+      "allergenes": "Gluten, Œufs, Lait, Fruits à coque, Soja"
     }
   ]
 }
